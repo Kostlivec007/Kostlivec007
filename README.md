@@ -1,4 +1,5 @@
-# My stats
+<img src="generated/card.svg" alt="Kostlivec007 – GitHub stats">
 
-![](https://raw.githubusercontent.com/Kostlivec007/Kostlivec007/master/generated/overview.svg#gh-dark-mode-only)
-![](https://raw.githubusercontent.com/Kostlivec007/Kostlivec007/master/generated/languages.svg#gh-dark-mode-only)
+“If you only do what you can do, you will never be more than you are now.” — Shifu
+
+[Discord: \_Kostlivec\_](https://discord.com/users/245974961146036225)

@@ -1,0 +1,17 @@
+# Texts of the stats card. The generator checks overlaps and names a field that is too long.
+domain = "builds game systems, tools and web apps"
+tagline = "I'm a dreamer. Nothing is impossible."
+discord = "_Kostlivec_"  # empty = hidden
+
+# exactly 3 projects
+[[projects]]
+name = "Match recorder"
+what = "match reports, player stats, PDF exports"
+
+[[projects]]
+name = "Air-combat game server"
+what = "jets, missiles, leaderboards"
+
+[[projects]]
+name = "Server scripts"
+what = "player systems, company economy, vehicle impound"
